@@ -94,7 +94,7 @@ fusionar_equipo(P1, P2, EquipoFusionado) :-
 generar_reporte(Personaje, MisionID, Mensaje) :-
     puede_aceptar(Personaje, MisionID),
     mision(MisionID, Nombre, _, XP),
-    conjugar_accion("ser", presente, tercera, singular, F),t
+    conjugar_accion("ser", presente, tercera, singular, F),
     atomic_list_concat(
         [Personaje, F, 'capaz de completar', Nombre, 'por', XP, 'XP'],
         ' ', Mensaje).
